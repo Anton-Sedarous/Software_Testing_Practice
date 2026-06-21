@@ -1,0 +1,130 @@
+{
+	"info": {
+		"_postman_id": "8ac9a105-657e-4a09-8bf3-835af653e406",
+		"name": "wether api task",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51100824",
+		"_collection_link": "https://tony-sedarous-azer-5583353.postman.co/workspace/project1~720187f3-44ba-4afb-9ee5-a385b21b77fe/collection/51100824-8ac9a105-657e-4a09-8bf3-835af653e406?action=share&source=collection_link&creator=51100824"
+	},
+	"item": [
+		{
+			"name": "current weather",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "key",
+							"value": "8e5e8668811e4bf291895549250311",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{{\r\n\r\n}}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://api.weatherapi.com/v1/current.json?key=8e5e8668811e4bf291895549250311&q=Cairo",
+					"protocol": "http",
+					"host": [
+						"api",
+						"weatherapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"current.json"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "8e5e8668811e4bf291895549250311"
+						},
+						{
+							"key": "q",
+							"value": "Cairo"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "forecast",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://api.weatherapi.com/v1/current.json?key=8e5e8668811e4bf291895549250311&q=london&days=3",
+					"protocol": "http",
+					"host": [
+						"api",
+						"weatherapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"current.json"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "8e5e8668811e4bf291895549250311"
+						},
+						{
+							"key": "q",
+							"value": "london"
+						},
+						{
+							"key": "days",
+							"value": "3"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Search or Autocomplete API",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://api.weatherapi.com/v1/current.json?key=8e5e8668811e4bf291895549250311&q=Alexandria",
+					"protocol": "http",
+					"host": [
+						"api",
+						"weatherapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"current.json"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "8e5e8668811e4bf291895549250311"
+						},
+						{
+							"key": "q",
+							"value": "Alexandria"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,327 @@
+{
+	"info": {
+		"_postman_id": "a48d18c0-4a07-4d40-b4b1-0ee782bdf855",
+		"name": "ANTON SEDAROUS AZER",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51100824",
+		"_collection_link": "https://tony-sedarous-azer-5583353.postman.co/workspace/project1~720187f3-44ba-4afb-9ee5-a385b21b77fe/collection/51100824-a48d18c0-4a07-4d40-b4b1-0ee782bdf855?action=share&source=collection_link&creator=51100824"
+	},
+	"item": [
+		{
+			"name": "Register as a user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Your Name\",\r\n    \"email\": \"user1234@gmail.com\",\r\n    \"password\": \"1234\",\r\n    \"role\": \"user\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/register",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Register as a user Copy 2",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"alsisi7@gmail.com\",\r\n    \"password\": \"1234\",\r\n    \"role\": \"user\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/register",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login as a user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"user1234@gmail.com\",\r\n    \"password\": \"1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/login",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Profile Data",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mjk2LCJlbWFpbCI6InVzZXIxMjM0QGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3MDk2OTI2LCJleHAiOjE3NjcxMDA1MjZ9.zKfYsmgQjGlK_34Fl8w2n7C6pZh6GYcU0QhrvLRX9gI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/profile",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"profile"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get User Data Only",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mjk2LCJlbWFpbCI6InVzZXIxMjM0QGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3MDk2OTI2LCJleHAiOjE3NjcxMDA1MjZ9.zKfYsmgQjGlK_34Fl8w2n7C6pZh6GYcU0QhrvLRX9gI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/user",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "register as admin",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"admin1234@gmail.com\",\r\n    \"password\": \"1234\",\r\n    \"role\":\"admin\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/register",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login as admin",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"admin1234@gmail.com\",\r\n    \"password\": \"1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/login",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Admin Data Only",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzA2LCJlbWFpbCI6ImFkbWluMTIzNEBnbWFpbC5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjcwOTg3MTYsImV4cCI6MTc2NzEwMjMxNn0.75NnJT-7TwOMS7EUvIxUPUuXbTJfWk1PMUKARAjVMO8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/admin",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"admin"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all products",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Mjk2LCJlbWFpbCI6InVzZXIxMjM0QGdtYWlsLmNvbSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3MDk2OTI2LCJleHAiOjE3NjcxMDA1MjZ9.zKfYsmgQjGlK_34Fl8w2n7C6pZh6GYcU0QhrvLRX9gI",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/products",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add new products admin only",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MzA2LCJlbWFpbCI6ImFkbWluMTIzNEBnbWFpbC5jb20iLCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NjcwOTg3MTYsImV4cCI6MTc2NzEwMjMxNn0.75NnJT-7TwOMS7EUvIxUPUuXbTJfWk1PMUKARAjVMO8",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"samsung a 17\",\r\n    \"price\":\"5000\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://smartapp-nkrd.onrender.com/products",
+					"protocol": "https",
+					"host": [
+						"smartapp-nkrd",
+						"onrender",
+						"com"
+					],
+					"path": [
+						"products"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
